@@ -14,6 +14,7 @@ public class LargestInArray{
                 max=arr[i];
             }
         }
-        System.out.println(max);
+        System.out.println("max >>> " + max);
+        System.out.println("max >>> " + max);
     }
 }
